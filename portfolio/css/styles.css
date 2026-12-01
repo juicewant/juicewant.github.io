@@ -56,7 +56,7 @@ nav a:hover,nav a[aria-current="true"]{border-color:var(--accent)}
 .filters{display:flex;gap:.5rem;margin:1rem 0 1.5rem;flex-wrap:wrap}
 .filter{font:inherit;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem;cursor:pointer}
 .filter[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.cards{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(25rem,1fr))}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.25rem;display:flex;flex-direction:column}
 .card[hidden]{display:none}
 .card img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;margin-bottom:.9rem}
