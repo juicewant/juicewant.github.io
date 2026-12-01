@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshua Layug | Data Analyst & Automation Specialist</title>
+  <meta name="description" content="Portfolio of Joshua Layug: master data governance, Python automation, Streamlit tools and Power Platform workflows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#home">Joshua Layug</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>I clean up master data and automate the repetitive work around it.</h1>
+        <p class="lead">Data Analyst &amp; Automation Specialist. I build Python, Streamlit and Power Platform tools that make records consistent and approvals faster.</p>
+        <p class="actions">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="assets/resume.pdf">Download resume (PDF)</a>
+        </p>
+      </div>
+      <figure class="demo">
+        <figcaption>What my Standardizer does (made-up sample rows)</figcaption>
+        <table>
+          <thead><tr><th scope="col">Raw input</th><th scope="col">Standardized</th></tr></thead>
+          <tbody>
+            <tr><td class="raw">ENGR. juan dela cruz (JD)</td><td class="clean">Juan Dela Cruz</td></tr>
+            <tr><td class="raw">acme trading inc., ph</td><td class="clean">Acme Trading INC, PH</td></tr>
+            <tr><td class="raw">0917-123-4567 / loc 12</td><td class="clean">0917 123 4567</td></tr>
+          </tbody>
+        </table>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I'm a Computer Science graduate (Cum Laude) working in master data governance. Day to day I validate and standardize records in SAP, and I turn repeated manual steps into scripts, apps and flows.</p>
+      <p>I'm now growing toward cloud and automation engineering. [Add one sentence about what you want to build next.]</p>
+      <p class="muted">Based in Cavite, Philippines.</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="tint">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div><h3>Data &amp; analysis</h3><ul class="chips"><li>Data cleansing</li><li>Master data governance</li><li>pandas</li><li>Excel</li><li>Power BI</li></ul></div>
+        <div><h3>Data engineering</h3><ul class="chips"><li>SQL</li><li>dbt</li><li>DuckDB</li><li>PostgreSQL</li><li>Docker</li><li>Metabase</li><li>Faker</li></ul></div>
+        <div><h3>Automation</h3><ul class="chips"><li>Python</li><li>Selenium</li><li>Power Automate</li><li>Power Apps</li><li>SharePoint Online</li></ul></div>
+        <div><h3>Apps &amp; tooling</h3><ul class="chips"><li>Streamlit</li><li>CustomTkinter</li><li>Git &amp; GitHub</li><li>JIRA</li></ul></div>
+        <div><h3>Business systems</h3><ul class="chips"><li>SAP</li><li>Salesforce</li></ul></div>
+      </div>
+      <p class="muted small">Certificates: IBM Data Science Tools, IBM Data Science Methodology (Sept 2025).</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="muted">Filter by type. Projects built for an employer show a case study instead of source code.</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="data" aria-pressed="false">Data pipelines</button>
+        <button type="button" class="filter" data-filter="python" aria-pressed="false">Python tools</button>
+        <button type="button" class="filter" data-filter="power" aria-pressed="false">Power Platform</button>
+      </div>
+
+      <div class="cards">
+        <article class="card" data-type="data">
+          <img src="assets/images/dashboard.png" alt="Olist dashboard showing revenue growth, delivery performance and repeat customers" width="1200" height="675" loading="lazy" onerror="this.remove()">
+          <p class="tag open">Open source · Finished · Public data</p>
+          <h3>Olist E-commerce Analytics Pipeline</h3>
+          <p>ELT pipeline on the public Brazilian Olist e-commerce dataset. Python loads raw data and live currency rates into DuckDB, dbt builds a tested star schema, and Metabase serves a dashboard on revenue growth, delivery performance and repeat customers.</p>
+          <p class="result">91.9% of delivered orders arrive on time</p>
+          <p class="stack">Python · DuckDB · dbt · Metabase · Docker · SQL</p>
+          <p class="links">
+            <a href="https://github.com/juicewant/olist-ecommerce-pipeline">GitHub</a>
+            <a href="https://github.com/juicewant/olist-ecommerce-pipeline#readme">README</a>
+          </p>
+        </article>
+
+        <article class="card" data-type="data power">
+          <img src="assets/images/page1_scorecard.png" alt="Power BI quality scorecard page for the Instrument Master Data Quality Pipeline" width="1200" height="675" loading="lazy" onerror="this.remove()">
+          <p class="tag open">Open source · In progress · Synthetic data</p>
+          <h3>Instrument Master Data Quality Pipeline</h3>
+          <p>Pipeline that generates synthetic master data for a fictional instruments company, detects defects with 14 data quality rules, scores quality over six monthly snapshots, and shows issues, steward worklists and fix speed in a five-page Power BI dashboard.</p>
+          <p class="result">61% fewer open issues, May to October (synthetic data)</p>
+          <p class="stack">Python · Faker · PostgreSQL · dbt · Power BI · Docker</p>
+          <p class="links">
+            <a href="https://github.com/juicewant/instrument-master-data-quality">GitHub</a>
+            <a href="https://github.com/juicewant/instrument-master-data-quality#readme">README</a>
+          </p>
+        </article>
+
+        <article class="card" data-type="python">
+          <p class="tag open">Open source · Live demo</p>
+          <h3>SAP Standardizer</h3>
+          <p>A Streamlit app that standardizes company names, individual names (salutation, first and last name) and Philippine phone numbers, then exports a CSV.</p>
+          <p class="stack">Python · Streamlit · pandas · nameparser · gender-guesser</p>
+          <p class="links">
+            <a href="https://sap-standardizer.streamlit.app/">Live demo</a>
+            <a href="https://github.com/juicewant/SAP-Standardizer">GitHub</a>
+            <a href="https://github.com/juicewant/SAP-Standardizer#readme">Docs</a>
+          </p>
+        </article>
+
+        <article class="card" data-type="python">
+          <p class="tag private">Private · Case study</p>
+          <h3>Browser Automation Builder</h3>
+          <p>A desktop tool where a user records steps in the browser, maps Excel columns to form fields and runs them row by row. Includes an element inspector, per-step delays, a run log and an Excel report.</p>
+          <p class="stack">Python · Selenium · CustomTkinter · pandas</p>
+          <p class="links">
+            <a href="https://github.com/juicewant/browser-automation-builder">Case study</a>
+            <span class="note">Source code is not public (employer systems)</span>
+          </p>
+        </article>
+
+        <article class="card" data-type="power">
+          <p class="tag private">Private · Case study</p>
+          <h3>Credit Note Request &amp; Approval</h3>
+          <p>Replaced a Word-based credit note form with a Power Apps form and Power Automate approvals. Approvals route by amount, requesters get email updates, and customers come from a synced SharePoint list.</p>
+          <p class="stack">Power Apps · Power Automate · SharePoint Online · Office 365 Outlook · Excel Online</p>
+          <p class="links">
+            <a href="[CASE-STUDY-LINK]">Case study</a>
+            <a href="[SANITIZED-DOCS-LINK]">Flow documentation</a>
+          </p>
+        </article>
+
+        <!-- Copy a card above to add more projects. -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="tint">
+    <div class="wrap">
+      <h2>Experience &amp; Resume</h2>
+      <article class="job">
+        <h3>Data Cleansing Specialist / Data Analyst</h3>
+        <p class="muted">Mettler-Toledo, Alabang · Jan 2026 to Dec 2026</p>
+        <ul>
+          <li>Passive governance checks on 2,000+ SAP records.</li>
+          <li>Validate Data Steward change requests.</li>
+          <li>Build automated summary reports in Power BI and track reporting work in JIRA.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>BS Computer Science, Cum Laude</h3>
+        <p class="muted">Cavite State University, Silang Campus · Graduated Aug 2025</p>
+      </article>
+      <p><a class="btn" href="assets/resume.pdf">Download resume (PDF)</a></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Open to Master Data Analyst, Data Analyst and Business Analyst roles.</p>
+      <ul class="contact">
+        <li>Email: <a href="mailto:joshualayug0507@gmail.com">Joshualayug0507@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/joshua-layug-2406292b2/">Joshua Layug</a></li>
+        <li>GitHub: <a href="https://github.com/juicewant">Juicewant</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><p class="muted small">© <span id="year">2026</span> Joshua Layug. Examples on this site use made-up or anonymized data.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
