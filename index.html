@@ -69,13 +69,11 @@
     <div class="wrap">
       <h2>Skills</h2>
       <div class="skill-grid">
-        <div><h3>Data &amp; analysis</h3><ul class="chips"><li>Data cleansing</li><li>Master data governance</li><li>pandas</li><li>Excel</li><li>Power BI</li></ul></div>
-        <div><h3>Data engineering</h3><ul class="chips"><li>SQL</li><li>dbt</li><li>DuckDB</li><li>PostgreSQL</li><li>Docker</li><li>Metabase</li><li>Faker</li></ul></div>
-        <div><h3>Automation</h3><ul class="chips"><li>Python</li><li>Selenium</li><li>Power Automate</li><li>Power Apps</li><li>SharePoint Online</li></ul></div>
-        <div><h3>Apps &amp; tooling</h3><ul class="chips"><li>Streamlit</li><li>CustomTkinter</li><li>Git &amp; GitHub</li></ul></div>
-        <div><h3>Business systems</h3><ul class="chips"><li>SAP</li><li>Salesforce</li></ul></div>
+        <div><h3>Data &amp; analysis</h3><ul class="chips"><li>Python (pandas)</li><li>SQL</li><li>Power BI</li><li>Power Query</li></ul></div>
+        <div><h3>Data engineering</h3><ul class="chips"><li>PostgreSQL</li><li>DuckDB</li><li>dbt</li><li>Docker</li><li>Metabase</li></ul></div>
+        <div><h3>Automation &amp; apps</h3><ul class="chips"><li>Selenium</li><li>Power Automate</li><li>Power Apps</li><li>SharePoint Online</li><li>Streamlit</li></ul></div>
+        <div><h3>Tools</h3><ul class="chips"><li>Git &amp; GitHub</li></ul></div>
       </div>
-      <p class="muted small">Certificates: IBM Data Science Tools, IBM Data Science Methodology (Sept 2025).</p>
     </div>
   </section>
 
@@ -93,7 +91,10 @@
 
       <div class="cards">
         <article class="card" data-type="data">
-          <img src="assets/images/dashboard.png" alt="Olist dashboard showing revenue growth, delivery performance and repeat customers" width="1200" height="675" loading="lazy" onerror="this.remove()">
+          <a class="shot" href="assets/images/dashboard.png" target="_blank" rel="noopener">
+            <img src="assets/images/dashboard.png" alt="Olist executive dashboard: revenue and growth, delivery performance and repeat customers by state" width="1067" height="1393" loading="lazy">
+            <span class="sr-only">(opens the full image in a new tab)</span>
+          </a>
           <p class="tag open">Open source · Finished · Public data</p>
           <h3>Olist E-commerce Analytics Pipeline</h3>
           <p>ELT pipeline on the public Brazilian Olist e-commerce dataset. Python loads raw data and live currency rates into DuckDB, dbt builds a tested star schema, and Metabase serves a dashboard on revenue growth, delivery performance and repeat customers.</p>
@@ -106,8 +107,16 @@
         </article>
 
         <article class="card" data-type="data power">
-          <img src="assets/images/page1_scorecard.png" alt="Power BI quality scorecard page for the Instrument Master Data Quality Pipeline" width="1200" height="675" loading="lazy" onerror="this.remove()">
-          <img src="assets/images/page4_fix_speed.png" alt="Power BI quality scorecard page for the Instrument Master Data Quality Pipeline" width="1200" height="675" loading="lazy" onerror="this.remove()">
+          <div class="shots">
+            <a class="shot" href="assets/images/page1_scorecard.png" target="_blank" rel="noopener">
+              <img src="assets/images/page1_scorecard.png" alt="Power BI executive scorecard: data issues fell 61% between May and October, with issues by quality dimension" width="1777" height="921" loading="lazy">
+              <span class="sr-only">(opens the full image in a new tab)</span>
+            </a>
+            <a class="shot" href="assets/images/page4_fix_speed.png" target="_blank" rel="noopener">
+              <img src="assets/images/page4_fix_speed.png" alt="Power BI fix speed page: open requests, average resolution days and SLA compliance by priority and region" width="1781" height="920" loading="lazy">
+              <span class="sr-only">(opens the full image in a new tab)</span>
+            </a>
+          </div>
           <p class="tag open">Open source · Finished · Synthetic data</p>
           <h3>Instrument Master Data Quality Pipeline</h3>
           <p>Pipeline that generates synthetic master data for a fictional instruments company, detects defects with 14 data quality rules, scores quality over six monthly snapshots, and shows issues, steward worklists and fix speed in a five-page Power BI dashboard.</p>
@@ -122,22 +131,29 @@
         <article class="card" data-type="python">
           <p class="tag open">Open source · Live demo</p>
           <h3>SAP Standardizer</h3>
-          <p>A Streamlit app that standardizes company names, individual names (salutation, first and last name) and Philippine phone numbers, then exports a CSV.</p>
+          <p>A Streamlit app that standardizes company names, individual names (salutation, first and last name) and Philippine phone numbers, then exports a CSV. See the raw-to-standardized example at the top of this page.</p>
           <p class="stack">Python · Streamlit · pandas · nameparser · gender-guesser</p>
           <p class="links">
             <a href="https://data-standardizer.streamlit.app/">Live demo</a>
             <a href="https://github.com/juicewant/SAP-Standardizer">GitHub</a>
-            <a href="https://github.com/juicewant/SAP-Standardizer#readme">Docs</a>
+            <a href="https://github.com/juicewant/SAP-Standardizer#readme">README</a>
           </p>
         </article>
 
         <article class="card" data-type="python">
           <p class="tag private">Private · Case study</p>
           <h3>Browser Automation Builder</h3>
-          <p>A desktop tool where a user records steps in the browser, maps Excel columns to form fields and runs them row by row. Includes an element inspector, per-step delays, a run log and an Excel report.</p>
+          <p>A Python and Selenium framework that fills in and updates records in the browser automatically, driven by Excel rows.</p>
+          <p class="result">Processes 400+ records per hour with near-zero errors</p>
           <p class="stack">Python · Selenium · CustomTkinter · pandas</p>
+          <details>
+            <summary>Read the case study</summary>
+            <p><strong>Problem.</strong> Repetitive data entry in a web-based business tool took hours of manual work and invited typing errors.</p>
+            <p><strong>What I built.</strong> A Python and Selenium framework that fills in and updates records in the browser automatically.</p>
+            <p><strong>Result.</strong> Processes 400+ records per hour with near-zero errors, cutting manual data entry effort.</p>
+          </details>
           <p class="links">
-            <a href="https://github.com/juicewant/browser-automation-builder">Case study</a>
+            <a href="https://github.com/juicewant/browser-automation-builder">Case study on GitHub</a>
             <span class="note">Source code is not public (employer systems)</span>
           </p>
         </article>
@@ -145,10 +161,17 @@
         <article class="card" data-type="power">
           <p class="tag private">Private · Case study</p>
           <h3>Credit Note Request &amp; Approval</h3>
-          <p>Replaced a Word-based credit note form with a Power Apps form and Power Automate approvals. Approvals route by amount, requesters get email updates, and customers come from a synced SharePoint list.</p>
-          <p class="stack">Power Apps · Power Automate · SharePoint Online · Office 365 Outlook · Excel Online</p>
+          <p>A Power Apps form and Power Automate workflow that replaced a Word-based credit note process.</p>
+          <p class="result">In use by 6-20 people, about 5 requests per week, 10-20 minute average approval</p>
+          <p class="stack">Power Apps · Power Automate · SharePoint Online</p>
+          <details>
+            <summary>Read the case study</summary>
+            <p><strong>Problem.</strong> Credit note requests were handled on a Word form and routed for approval by hand.</p>
+            <p><strong>What I built.</strong> A Power Apps form with required-field validation and a searchable customer lookup, backed by SharePoint lists. A Power Automate workflow numbers each request, routes it for approval by amount, records approver comments and timestamps, and sends itemized email notifications.</p>
+            <p><strong>Result.</strong> Now in use by 6-20 people, handling about 5 requests per week with an average approval time of 10-20 minutes.</p>
+          </details>
           <p class="links">
-            <a href="https://github.com/juicewant/credit-note-approval-case-study#readme">Case study</a>
+            <a href="https://github.com/juicewant/credit-note-approval-case-study#readme">Case study on GitHub</a>
           </p>
         </article>
 
@@ -163,7 +186,7 @@
       <h2>Experience &amp; Resume</h2>
       <article class="job">
         <h3>Data Cleansing Specialist / Data Analyst</h3>
-        <p class="muted">Mettler-Toledo, Alabang · Jan 2026 to Present</p>
+        <p class="muted">A multinational manufacturer · January 2026 – Present</p>
         <ul>
           <li>Standardized 7,000+ customer accounts and 30,000+ contact records using a Python and Power Query fuzzy-matching engine built to support an ERP migration.</li>
           <li>Ran governance reviews on 2,000+ customer master records with validated mass update templates; weekly reporting lifted new-record accuracy from 60% to 90% in 3 weeks.</li>
@@ -172,8 +195,39 @@
         </ul>
       </article>
       <article class="job">
+        <h3>Field Operations Support</h3>
+        <p class="muted">Universal Storefront Services Corporation · Aug 2025 – Dec 2025</p>
+        <ul>
+          <li>Maintained and audited beneficiary databases, improving data accuracy, consistency, and accessibility for the operations team.</li>
+          <li>Performed KYC (Know Your Customer) verification and data validation, supporting regulatory compliance and accurate recordkeeping.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Content Moderator (Data Quality Analyst)</h3>
+        <p class="muted">Support 360 Contact BPO · Mar 2024 – Jul 2025</p>
+        <ul>
+          <li>Audited 1,500+ records weekly under time-sensitive conditions, sustaining 98% accuracy and 95%+ QA audit scores.</li>
+          <li>Identified data trends and anomalies that drove a 20% reduction in false-positive flags and improved system filtering logic.</li>
+        </ul>
+      </article>
+      <article class="job">
+        <h3>Health Information Management Intern</h3>
+        <p class="muted">Barangay Langkaan II · Jul 2024 – Aug 2024</p>
+        <ul>
+          <li>Encoded and validated resident health records at high volume, maintaining data integrity and confidentiality.</li>
+          <li>Built spreadsheets and digital forms to generate analytical reports supporting daily administrative decisions.</li>
+        </ul>
+      </article>
+      <article class="job">
         <h3>BS Computer Science, Cum Laude</h3>
-        <p class="muted">Cavite State University, Silang Campus · Graduated Aug 2025</p>
+        <p class="muted">Cavite State University, Silang Campus · August 2025</p>
+      </article>
+      <article class="job">
+        <h3>Certificates</h3>
+        <ul>
+          <li>IBM Data Science Tools (DS0105EN), September 2025</li>
+          <li>IBM Data Science Methodology (DS0103EN), September 2025</li>
+        </ul>
       </article>
       <p><a class="btn" href="assets/resume.pdf">Download resume (PDF)</a></p>
     </div>
@@ -185,9 +239,9 @@
       <h2>Contact</h2>
       <p>Open to Data Analyst, Business Analyst and Automation Engineer roles.</p>
       <ul class="contact">
-        <li>Email: <a href="mailto:joshualayug0507@gmail.com">Joshualayug0507@gmail.com</a></li>
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/joshua-layug-2406292b2/">Joshua Layug</a></li>
-        <li>GitHub: <a href="https://github.com/juicewant">Juicewant</a></li>
+        <li>Email: <a href="mailto:joshualayug0507@gmail.com">joshualayug0507@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/joshua-layug-2406292b2/">linkedin.com/in/joshua-layug-2406292b2</a></li>
+        <li>GitHub: <a href="https://github.com/juicewant">github.com/juicewant</a></li>
       </ul>
     </div>
   </section>
